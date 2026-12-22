@@ -1,7 +1,7 @@
 # uptimecraft - Day 2
 # The logic behind every monitoring alert.
 
-cpu_usage = 40
+cpu_usage = 85
 threshold = 80
 
 if cpu_usage > threshold:
