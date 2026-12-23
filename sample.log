@@ -1,0 +1,6 @@
+INFO server started
+ERROR disk full on server1
+INFO user logged in
+ERROR connection timeout on server2
+WARN memory high
+ERROR service crashed on db-01
