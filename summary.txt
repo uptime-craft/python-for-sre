@@ -1,0 +1,4 @@
+INFO: 3
+WARN: 2
+ERROR: 3
+Total lines: 8

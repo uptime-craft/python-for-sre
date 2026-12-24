@@ -1,0 +1,8 @@
+INFO server started
+ERROR disk full on server1
+INFO user logged in
+WARN memory high on server2
+ERROR connection timeout on server2
+WARN cpu spike on web-01
+INFO health check passed
+ERROR service crashed on db-01
