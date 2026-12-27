@@ -12,6 +12,7 @@ Python automation scripts for SRE and cloud operations.
 | 4 | `log_parser.py` | Reads a real log file, prints ERROR lines |
 | 5 | `log_summary.py` | Counts INFO/WARN/ERROR and writes `summary.txt` |
 | 6 | `log_cli.py` | CLI tool using `argparse`: filter logs by `--file` and `--level` |
+| 7 | `log_cli_safe.py` | Safe CLI with `try/except` + `logging`; clean error on missing file |
 
 ## How to run
 
@@ -30,3 +31,10 @@ py log_summary.py
 
 # Day 6
 py log_cli.py --file day5.log --level WARN
+
+# Day 6
+py log_cli.py --file day5.log --level WARN
+
+# Day 7
+py log_cli_safe.py --file day5.log --level ERROR
+py log_cli_safe.py --file does_not_exist.log
