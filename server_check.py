@@ -1,4 +1,3 @@
-# uptimecraft - Day 3
 # Checking multiple servers with a list and loop.
 
 servers = [

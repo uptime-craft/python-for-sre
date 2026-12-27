@@ -1,4 +1,3 @@
-# uptimecraft - Day 2
 # The logic behind every monitoring alert.
 
 cpu_usage = 85

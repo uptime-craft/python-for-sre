@@ -1,28 +1,28 @@
-with open("day5.log", "r") as file:
-    lines = file.readlines()
+# Filter log lines by level from the command line.
 
-error_count = 0
-info_count =0
-warn_count = 0
+import argparse
+import os
 
+# Set up CLI flags
+parser = argparse.ArgumentParser(description="Filter logs by level")
+parser.add_argument("--file", required=True, help="Path to log file")
+parser.add_argument("--level", default="ERROR", help="Log level to filter (ERROR, WARN, INFO)")
 
-for line in lines:
-        if "INFO" in line:
-            info_count += 1
-        elif "WARN" in line:
-             warn_count +=1
-        elif "ERROR" in line:
-             error_count +=1
+args = parser.parse_args()
 
-total = info_count+error_count+warn_count
+# Fail cleanly if file does not exist
+if not os.path.exists(args.file):
+    print(f"Error: file {args.file} not found")
+    exit(1)
 
-print(f"INFO: {info_count}")
-print(f"WARN: {warn_count}")
-print(f"ERROR: {error_count}")
-print(f"Total lines: {total}")
+count = 0
 
-with open("summary.txt", "w") as out:
-    out.write(f"INFO: {info_count}\n")
-    out.write(f"WARN: {warn_count}\n")
-    out.write(f"ERROR: {error_count}\n")
-    out.write(f"Total lines: {info_count + warn_count + error_count}\n")
+# Read file line by line and print matching lines
+with open(args.file, "r") as f:
+    for line in f:
+        if args.level in line:
+            print(line.strip())
+            count += 1
+
+# Final summary
+print(f"Total {args.level} lines: {count}")

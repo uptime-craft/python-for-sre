@@ -1,4 +1,3 @@
-# uptimecraft - Day 1
 # The craft of keeping systems alive.
 
 service_name = "production-api"
