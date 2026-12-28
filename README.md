@@ -39,3 +39,6 @@ py log_cli.py --file day5.log --level WARN
 # Day 7
 py log_cli_safe.py --file day5.log --level ERROR
 py log_cli_safe.py --file does_not_exist.log
+
+# Day 8
+py health_check.py
