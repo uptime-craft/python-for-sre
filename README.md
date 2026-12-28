@@ -13,6 +13,7 @@ Python automation scripts for SRE and cloud operations.
 | 5 | `log_summary.py` | Counts INFO/WARN/ERROR and writes `summary.txt` |
 | 6 | `log_cli.py` | CLI tool using `argparse`: filter logs by `--file` and `--level` |
 | 7 | `log_cli_safe.py` | Safe CLI with `try/except` + `logging`; clean error on missing file |
+| 8 | `health_check.py` | Real CPU/memory check with `psutil`, thresholds + alert count |
 
 ## How to run
 
