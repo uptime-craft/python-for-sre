@@ -14,6 +14,7 @@ Python automation scripts for SRE and cloud operations.
 | 6 | `log_cli.py` | CLI tool using `argparse`: filter logs by `--file` and `--level` |
 | 7 | `log_cli_safe.py` | Safe CLI with `try/except` + `logging`; clean error on missing file |
 | 8 | `health_check.py` | Real CPU/memory check with `psutil`, thresholds + alert count |
+| 9 | `health_check_ts.py` | Health check with timestamps + `health_report.txt` output |
 
 ## How to run
 
@@ -42,3 +43,6 @@ py log_cli_safe.py --file does_not_exist.log
 
 # Day 8
 py health_check.py
+
+# Day 9
+py health_check_ts.py
