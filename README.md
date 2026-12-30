@@ -15,6 +15,7 @@ Python automation scripts for SRE and cloud operations.
 | 7 | `log_cli_safe.py` | Safe CLI with `try/except` + `logging`; clean error on missing file |
 | 8 | `health_check.py` | Real CPU/memory check with `psutil`, thresholds + alert count |
 | 9 | `health_check_ts.py` | Health check with timestamps + `health_report.txt` output |
+| 10 | `json_check.py` | Parse `servers.json`, check CPU alerts + offline status |
 
 ## How to run
 
@@ -46,3 +47,6 @@ py health_check.py
 
 # Day 9
 py health_check_ts.py
+
+# Day 10
+py json_check.py

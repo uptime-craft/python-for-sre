@@ -1,0 +1,9 @@
+{
+  "environment": "prod",
+  "servers": [
+    {"name": "web-01", "cpu": 42, "status": "running"},
+    {"name": "web-02", "cpu": 87, "status": "running"},
+    {"name": "db-01", "cpu": 93, "status": "running"},
+    {"name": "cache-01", "cpu": 65, "status": "stopped"}
+  ]
+}
