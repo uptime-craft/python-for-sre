@@ -16,6 +16,7 @@ Python automation scripts for SRE and cloud operations.
 | 8 | `health_check.py` | Real CPU/memory check with `psutil`, thresholds + alert count |
 | 9 | `health_check_ts.py` | Health check with timestamps + `health_report.txt` output |
 | 10 | `json_check.py` | Parse `servers.json`, check CPU alerts + offline status |
+| 11 | `api_check.py` | Call public API with `requests`, check status, count completed todos |
 
 ## How to run
 
@@ -50,3 +51,6 @@ py health_check_ts.py
 
 # Day 10
 py json_check.py
+
+# Day 11
+py api_check.py
