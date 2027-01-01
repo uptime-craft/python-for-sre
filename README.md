@@ -17,6 +17,7 @@ Python automation scripts for SRE and cloud operations.
 | 9 | `health_check_ts.py` | Health check with timestamps + `health_report.txt` output |
 | 10 | `json_check.py` | Parse `servers.json`, check CPU alerts + offline status |
 | 11 | `api_check.py` | Call public API with `requests`, check status, count completed todos |
+| 12 | `mock_s3.py` | Create and list S3 buckets with `boto3` against local AWS Emulator |
 
 ## How to run
 
@@ -36,9 +37,6 @@ py log_summary.py
 # Day 6
 py log_cli.py --file day5.log --level WARN
 
-# Day 6
-py log_cli.py --file day5.log --level WARN
-
 # Day 7
 py log_cli_safe.py --file day5.log --level ERROR
 py log_cli_safe.py --file does_not_exist.log
@@ -54,3 +52,23 @@ py json_check.py
 
 # Day 11
 py api_check.py
+
+# Day 12 (requires AWS Emulator running + env vars set)
+py mock_s3.py
+```
+
+
+## Day 12 note (AWS Emulator)
+
+Before running `mock_s3.py`, start the local AWS Emulator and set env vars:
+
+```powershell
+$env:AWS_ENDPOINT_URL = "https://127.0.0.1:9297"
+$env:AWS_SHARED_CREDENTIALS_FILE = "$env:USERPROFILE\.aws\emulator\9297\emulator_credentials"
+$env:AWS_CONFIG_FILE = "$env:USERPROFILE\.aws\emulator\9297\config"
+$env:AWS_CA_BUNDLE = "$env:USERPROFILE\.aws\emulator\9297\ca.pem"
+$env:AWS_EC2_METADATA_DISABLED = "true"
+$env:AWS_DISABLE_HOST_PREFIX_INJECTION = "true"
+$env:AWS_REGION = "us-east-1"
+$env:AWS_DEFAULT_REGION = "us-east-1"
+```
