@@ -18,6 +18,7 @@ Python automation scripts for SRE and cloud operations.
 | 10 | `json_check.py` | Parse `servers.json`, check CPU alerts + offline status |
 | 11 | `api_check.py` | Call public API with `requests`, check status, count completed todos |
 | 12 | `mock_s3.py` | Create and list S3 buckets with `boto3` against local AWS Emulator |
+| 13 | `s3_objects.py` | Upload and list objects in S3 bucket with `boto3` |
 
 ## How to run
 
@@ -72,3 +73,6 @@ $env:AWS_DISABLE_HOST_PREFIX_INJECTION = "true"
 $env:AWS_REGION = "us-east-1"
 $env:AWS_DEFAULT_REGION = "us-east-1"
 ```
+
+# Day 13 (requires AWS Emulator running + env vars set)
+py s3_objects.py
